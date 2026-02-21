@@ -1,0 +1,15 @@
+[project]
+name = "classic-rag-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.129.1",
+    "langchain-groq>=1.1.2",
+    "pinecone>=8.1.0",
+    "pypdf>=6.7.1",
+    "python-dotenv>=1.2.1",
+    "uvicorn>=0.41.0",
+]

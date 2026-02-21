@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Environments 
+.venv/
+my_env/
+
+# Python clutter
+__pycache__/
+*.pyc
+
+# Local Data
+docs/*.pdf
+
+#version
+.python-version
+
